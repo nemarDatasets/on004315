@@ -2,7 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Mood Manipulation and PST, Experiment 1",
-  "description": "This dataset comprises electroencephalography (EEG) recordings from 50 healthy control participants performing a reinforcement learning task under two mood conditions: sad mood manipulation (n=25) and neutral mood manipulation (n=25). The task included training and testing phases adapted from established reinforcement learning paradigms. Data were collected between 2019-2021 at the Cognitive Rhythms and Computation Lab at the University of New Mexico to investigate the effects of mood state on learning and decision-making processes.",
+  "description": "EEG dataset from a reinforcement learning task (probabilistic selection task, PST) performed by 50 healthy controls after either a sad or neutral mood manipulation (25 per group). The task has a training phase and a testing phase, and the mood induction took place separately beforehand. Data were collected between 2019 and 2021 at the Cognitive Rhythms and Computation Lab, University of New Mexico.",
+  "methods_description": "Participants completed a Matlab-implemented reinforcement learning task with training and testing sections, adapted from Frank et al. (2004). A separate mood manipulation (sad or neutral) was administered earlier. Data were collected 2019-2021 at the University of New Mexico, and additional metadata are in a spreadsheet in the code folder.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -20,20 +21,20 @@
       "term": "mood manipulation"
     },
     {
-      "term": "decision-making"
+      "term": "probabilistic selection task"
     },
     {
-      "term": "cognitive control"
+      "term": "sad mood"
+    },
+    {
+      "term": "Healthy Volunteers",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D064368"
     }
   ],
   "related_identifiers": [
     {
       "identifier": "https://github.com/nemarDatasets/on004315",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataexplorer/detail?dataset_id=on004315",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
     },
@@ -46,6 +47,11 @@
       "identifier": "10.18112/openneuro.ds004315.v1.0.0",
       "identifier_type": "DOI",
       "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/on004315",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
     }
   ],
   "resource_type_specific": "EEG Dataset",
@@ -53,7 +59,7 @@
     "eeg"
   ],
   "sizes": [
-    "10.5 GB (171 files)"
+    "9.81 GB (171 files)"
   ],
   "formats": [
     ".bmp",
@@ -70,6 +76,5 @@
     ".xlsx",
     ".yml"
   ],
-  "methods_description": "Participants completed a reinforcement learning task implemented in Matlab with distinct training and testing sections. Mood manipulation was performed prior to task administration, with participants assigned to either sad or neutral mood conditions. EEG data were recorded during task performance.",
   "source_hash": "f574552e7e793e06f80dbeaebca514c3cc8666c01c16e5e51bfb7a74c082bd43"
 }
